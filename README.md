@@ -1,7 +1,7 @@
-# 🌸 Dopamine Menu – Mindful Web App
+# 🌸 Dopamine Menu - Mindful Web App
 
 A beautifully designed **React + Tailwind** web app that replaces doomscrolling with mindfulness.  
-This app welcomes users with a mindful splash screen and then opens a **“Dopamine Menu”** — a list of fun, calming, and personalized mood-boosting activities.
+This app welcomes users with a mindful splash screen and then opens a **“Dopamine Menu”**  a list of fun, calming, and personalized mood-boosting activities.
 
 You can even **add your own activities**, and they’ll be saved automatically using **localStorage** 💾
 
